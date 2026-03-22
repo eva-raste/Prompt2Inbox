@@ -1,0 +1,20 @@
+{
+  "name": "daily-placement-boost",
+  "version": "1.0.0",
+  "description": "Daily placement preparation email assistant for tech placement prep.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "keywords": [
+    "placements",
+    "email",
+    "openai",
+    "scheduler"
+  ],
+  "author": "",
+  "license": "MIT"
+}
